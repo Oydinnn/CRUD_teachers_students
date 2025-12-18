@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "fullname": "sAli sAliyev",
+    "age": 16,
+    "email": "sali@gmail.com",
+    "password": "saliali",
+    "phone": "909989988"
+  },
+  {
+    "id": 2,
+    "fullname": "sVali Valiyev",
+    "age": 18,
+    "email": "svali@gmail.com",
+    "password": "svalivali",
+    "phone": "909989900"
+  },
+  {
+    "id": 3,
+    "fullname": "sli liyev",
+    "age": 19,
+    "email": "sli@gmail.com",
+    "password": "slili",
+    "phone": "909980088"
+  }
+]

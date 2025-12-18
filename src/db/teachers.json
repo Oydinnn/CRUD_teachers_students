@@ -1,0 +1,47 @@
+[
+    {
+        "id": 2,
+        "fullname": "Vali Valiyev",
+        "age": 28,
+        "email": "vali@gmail.com",
+        "password": "valivali",
+        "phone": "909989900"
+    },
+    {
+        "id": 3,
+        "fullname": "li liyev",
+        "age": 29,
+        "email": "li@gmail.com",
+        "password": "lili",
+        "phone": "909980088"
+    },
+    {
+        "id": 4,
+        "fullname": "vali",
+        "age": 19,
+        "email": "llllali19@gmail.com",
+        "password": "11",
+        "phone": "854985495"
+    },
+    {
+        "id": 5,
+        "fullname": "vali",
+        "age": 19,
+        "email": "vvvali19@gmail.com",
+        "password": "11"
+    },
+    {
+        "id": 6,
+        "fullname": "vali",
+        "age": 19,
+        "email": "llllali19@gmail.com",
+        "password": "11"
+    },
+    {
+        "id": 7,
+        "fullname": "vali",
+        "age": 19,
+        "email": "lllali19@gmail.com",
+        "password": "11"
+    }
+]
